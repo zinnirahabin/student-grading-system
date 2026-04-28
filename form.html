@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Grading</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+	    background-image: url('uniten.jpg');
+            background-size: cover;
+            background-position: top;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+	    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 450px;
+
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            color: #555;
+        }
+
+        input[type="text"],
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        a button {
+            background-color: #28a745;
+        }
+
+        a button:hover {
+            background-color: #1e7e34;
+        }
+
+        .logout-button {
+            background-color: #dc3545;
+        }
+
+        .logout-button:hover {
+            background-color: #b02a37;
+        }
+
+        .note {
+            font-size: 0.85em;
+            color: #777;
+            margin-bottom: 20px;
+        }
+
+        form {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Student Grading Form</h2>
+        <form action="/submit" method="POST">
+            <label for="name">Student Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="quiz1">Quiz 1 (10 marks):</label>
+            <input type="number" id="quiz1" name="quiz1" min="0" max="10" required>
+
+            <label for="quiz2">Quiz 2 (10 marks):</label>
+            <input type="number" id="quiz2" name="quiz2" min="0" max="10" required>
+
+            <label for="quiz3">Quiz 3 (10 marks):</label>
+            <input type="number" id="quiz3" name="quiz3" min="0" max="10" required>
+
+            <label for="midterm">Midterm (30 marks):</label>
+            <input type="number" id="midterm" name="midterm" min="0" max="30" required>
+
+            <label for="finalProject">Final Project (40 marks):</label>
+            <input type="number" id="finalProject" name="finalProject" min="0" max="40" required>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <a href="/students"><button>View Student List</button></a>
+
+        <form action="/logout" method="POST">
+            <button type="submit" class="logout-button">Logout</button>
+        </form>
+    </div>
+</body>
+</html>

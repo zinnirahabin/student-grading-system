@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Marks</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+	    background-image: url('uniten.jpg');
+            background-size: cover;
+            background-position: top;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+	    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white background */
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 900px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #e8f0fe;
+        }
+
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 30px;
+            color: #007bff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Student Marks</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Quiz 1<br><small>(out of 10)</small></th>
+                    <th>Quiz 2<br><small>(out of 10)</small></th>
+                    <th>Quiz 3<br><small>(out of 10)</small></th>
+                    <th>Midterm<br><small>(out of 30)</small></th>
+                    <th>Final Project<br><small>(out of 40)</small></th>
+                    <th>Total Marks<br><small>(/100)</small></th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Example student -->
+                <tr>
+                    <td>9</td>
+                    <td>8</td>
+                    <td>10</td>
+                    <td>27</td>
+                    <td>35</td>
+                    <td>89 / 100</td>
+                    <td>A</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <a href="/" class="back-link">Back to Home</a>
+    </div>
+</body>
+</html>
